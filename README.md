@@ -1,6 +1,6 @@
 <h2>
     Hi There <img src="https://github.com/ABSphreak/ABSphreak/blob/master/gifs/Hi.gif" height="25px"> <br />
-    I'm Gustavo Sales, software engenieer intern at Itaú Unibanco 🧡
+    I'm Gustavo Sales, software engenieer jr at Itaú Unibanco 🧡
 </h2>
 
 ## 🔎 About me
